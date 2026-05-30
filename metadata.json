@@ -1,0 +1,6 @@
+{
+  "name": "ZEROHUB",
+  "description": "A global community for gamers with full game searching, AI gaming personality suggestions, and a global chat room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
